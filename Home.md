@@ -9,6 +9,7 @@ Welcome to the myModules wiki!
 https://github.com/halva202/myModules/tree/master/passwordConfirm
 
 например, index.html
+
 хотелось бы строчки 43-45, 57-59 67-69 закомментировать, чисто чтобы 
 	
 	var password = document.getElementById('password').value;
